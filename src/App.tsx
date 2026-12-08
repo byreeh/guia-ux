@@ -301,7 +301,7 @@ export default function App() {
       </main>
 
       <footer className="py-6 text-center text-sm text-slate-400">
-        © 2026 Casa do {nome || 'Gatinho'} · Feito com Renata do G&amp;P | Todos os direitos reservados 🐾
+        © 2026 Casa do {nome || 'Gatinho'} · Feito com Renata da G&amp;P | Todos os direitos reservados 🐾
       </footer>
     </div>
   )
